@@ -1,0 +1,3 @@
+Dichiarazione di uso dell’AI
+Ho utilizzato OpenAI Codex per ricevere supporto nella revisione dell’interfaccia grafica in Java Swing e nel debugging del progetto, in particolare per aiutarmi a correggere alcuni errori ed a perfezionare la Wiki con alcune tabelle.
+Ho inoltre utilizzato OpenAI ImageGen tramite Codex per generare le due illustrazioni di ambientazione incluse nel progetto come risorse JPEG.
